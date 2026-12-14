@@ -404,7 +404,7 @@ Machine Learning | Data Science | Python | Predictive Analytics | Generative AI
 ### Project Links
 
 - **Live Application:** [Streamlit Dashboard](https://tata-steel-machine-failure-prediction-cak.streamlit.app)
-- **GitHub Repository:** [Add your repository URL here.]https://github.com/chandraAkiran/Tata-Steel-Machine-Failure-Prediction)
+- **GitHub Repository:** https://github.com/chandraAkiran/Tata-Steel-Machine-Failure-Prediction
 
 ---
 
